@@ -34,11 +34,6 @@
 - MongoDB
 - MySQL
 
-### Mobile Development
-- Kotlin
-- Jetpack Compose
-- Firebase
-
 ### Core CS
 - Data Structures & Algorithms
 - Object Oriented Programming
@@ -70,21 +65,6 @@
 - Razorpay Payment Integration
 - Modular Backend Architecture
 - Centralized Error Handling
-
----
-
-## 🛡 Women Safety Mobile Application
-
-**Tech Stack:** Kotlin • Firebase • Jetpack Compose • Firestore
-
-### Features
-
-- SOS Emergency Alerts
-- Live GPS Location Sharing
-- Firebase Authentication
-- Emergency SMS
-- Contact Management
-- Modern Android UI
 
 ---
 
